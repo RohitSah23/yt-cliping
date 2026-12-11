@@ -1,0 +1,6 @@
+yt-dlp>=2026.12.6
+faster-whisper>=1.1
+numpy
+onnxruntime
+fonttools
+pillow
